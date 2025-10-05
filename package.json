@@ -1,0 +1,12 @@
+{
+  "name": "emote-tracker-bot",
+  "version": "1.0.0",
+  "description": "Tracks Fortnite emotes and pings Discord",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}
